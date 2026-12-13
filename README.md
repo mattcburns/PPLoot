@@ -28,6 +28,12 @@ A lightweight World of Warcraft Forever addon that automatically loots when you 
 
 ## Installation
 
+### CurseForge (Recommended)
+
+Install directly via the [CurseForge project page](https://www.curseforge.com/wow/addons/pploot) or the CurseForge app.
+
+### Manual
+
 1. Download the latest `PPLoot-*.zip` from the [Releases](https://github.com/mattcburns/PPLoot/releases) page.
 2. Extract the `PPLoot` folder into your WoW AddOns directory:
    ```
